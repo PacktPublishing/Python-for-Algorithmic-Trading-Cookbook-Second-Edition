@@ -1,0 +1,26 @@
+Financial Modeling Assumptions for Automotive Sector Analysis
+
+Revenue Growth Assumptions:
+- Base case growth rate: 10-15% for growth companies, 3-5% for mature companies
+- Consider market share trends and industry growth rates
+- Factor in new product launches and geographic expansion
+
+Margin Assumptions:
+- Operating margin target: 8-12% for traditional automakers, 15-20% for EV-focused companies
+- Gross margin expectations based on production scale and battery costs
+- R&D spending as percentage of revenue: 5-8%
+
+Valuation Parameters:
+- Discount rate (WACC): 9-12% depending on company risk profile
+- Terminal growth rate: 2-3% (aligned with long-term GDP growth)
+- EV/Revenue multiple range: 1-3x for traditional, 3-8x for high-growth EV companies
+
+Capital Structure:
+- Target debt-to-equity ratio: 0.3-0.5
+- Tax rate assumption: 21% (US corporate rate)
+- CAPEX as percentage of revenue: 8-12%
+
+Risk Adjustments:
+- Add premium for regulatory uncertainty
+- Consider supply chain concentration risks
+- Factor in technology transition risks for traditional automakers

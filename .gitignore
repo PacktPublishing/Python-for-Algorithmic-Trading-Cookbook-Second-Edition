@@ -1,0 +1,109 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Credentials
+.env
+.env.local
+
+# Mac stuff
+.DS_Store
+
+# Office lock files
+~$*
+
+# Heavy files
+*.h5
+*.sqlite
+*.csv
+*.gz
+*.jar
+
+# IPython
+profile_default/
+ipython_config.py
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow and github.com/pdm-project/pdm
+__pypackages__/
+
+# IDEs
+.idea/
+.vscode/
+.claude/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.dmypy.json
+*.egg-info/
+build/
+dist/
+
+# Logs
+*.log
+
+# Serialized backtest results / pickles
+# (e.g. mean_reversion.pickle written by chapters 09-11 Zipline / Alphalens / Pyfolio recipes)
+*.pickle
+*.pkl
+
+# Columnar storage written by chapter 03 (Parquet, DuckDB, Polars) and 05 (ArcticDB)
+*.parquet
+*.arrow
+*.feather
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+*.duckdb.files/
+
+# ArcticDB / LMDB stores (chapter 05)
+# Library directories live next to the notebooks and contain an `_arctic_cfg/` subdir.
+**/equities/
+**/equity_options/
+**/fundamentals/
+**/rut-eod/
+*.lmdb/
+
+# DuckLake catalog + temp space (chapter 03e)
+ducklake/
+ducklake_data/
+temp/
+
+# Vector store / RAG persistence (chapter 06 LangChain Chroma + LlamaIndex)
+chroma/
+chroma_db/
+*.chroma/
+storage/
+.llama_index_cache/
+
+# Matplotlib / Plotly outputs not embedded in the notebook
+# (e.g. yieldcurve.mp4 rendered by chapter 04b)
+*.mp4
+*.mov
+*.gif
+
+# Plotly Dash assets cache (chapter 04)
+.dash_cache/
+assets/.cache/
+
+# Zipline data bundles and ingest cache (chapters 07, 09)
+.zipline/
+
+# Generic large binary outputs that shouldn't be checked in
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
