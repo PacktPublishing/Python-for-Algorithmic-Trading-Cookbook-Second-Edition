@@ -1,12 +1,12 @@
 # Python for Algorithmic Trading Cookbook, 2nd Edition
 
-<a href="https://www.packtpub.com/en-in/product/python-for-algorithmic-trading-cookbook-9781835084700"><img src="https://content.packt.com/_/image/xxlarge/B21323/cover_image_large.jpg" alt="Python for Algorithmic Trading Cookbook, 2nd Edition" height="256px" align="right"></a>
+<a href="https://www.packtpub.com/en-in/product/python-for-algorithmic-trading-cookbook-9781835084700"><img src="https://content.packt.com/B36696/cover_image.jpg?version=1782292516" alt="Python for Algorithmic Trading Cookbook, 2nd Edition" height="256px" align="right"></a>
 
 **Recipes for designing, building, and deploying algorithmic trading strategies with Python**
 
-By [Jason Strimpel](https://pyquantnews.substack.com/) | Published by [Packt](https://www.packtpub.com/en-in/product/python-for-algorithmic-trading-cookbook-9781835084700)
+By [Jason Strimpel](https://pyquantnews.substack.com/) | Published by [Packt](https://www.packtpub.com/en-in/product/python-for-algorithmic-trading-cookbook-9781806662029)
 
-[Buy on Amazon](https://amzn.to/4706Exu)
+[Buy on Amazon](https://www.amazon.com/Python-Algorithmic-Trading-Cookbook-algorithmic/dp/1806662035/ref=sr_1_2?crid=22QTSU95J3IRI&dib=eyJ2IjoiMSJ9.Uhgo3d821EznNwhNJ5e5qAPW52ny5JKAH49UACQ_BSdJSwtJpTnvY0u_qlS4-ZFkCdmHzzQX9cj-XwwZa6ZZ7XvbZdziIbhbotiY2dVcx0cdopr1DHnLPQlQIEIchTYKYu7vf-sNAmojcn5O9kvp3JZGcis0XV9IEplFZt_PZoWZFUeEMFBlGFolA80V-vRY7qzaOoEBqLPBNxgS65M-YMd0jf87FjiW9aOmdfx3gIg.XaBa7yTSbK4rB7eh5OPS5q5ywCtYP6KDt0K1qjpWjY8&dib_tag=se&keywords=python+for+algorithmic+trading+cookbook&qid=1783487905&sprefix=Python+for+Algorithmic+Trading+Cookbook%2Caps%2C335&sr=8-2)
 
 ---
 
